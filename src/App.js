@@ -1,37 +1,34 @@
-import React, { useState } from "react";
+import { Routes, Route } from "react-router-dom";
 
-function FavoriteFoods() {
-  const foods = ["Pizza", "Burger", "Biryani", "Ice Cream", "Pasta"];
+import Signup from "./components/Signup";
+import Login from "./components/Login";
+import Navbar from "./components/Navbar";
+import AddMedicine from "./components/AddMedicine";
+import MedicineList from "./components/MedicineList";
 
-  const [message, setMessage] = useState(
-    "Select a food that you love!"
-  );
+function App() {
 
-  const handleClick = (food) => {
-    setMessage(`I love ${food}!`);
-  };
+  const loggedInUser = localStorage.getItem("loggedInUser");
 
   return (
     <div>
-      <h2>My Favorite Foods</h2>
 
-      <ul>
-        {foods.map((food, index) => (
-          <li key={index}>
-            {food}
-            <button
-              onClick={() => handleClick(food)}
-              style={{ marginLeft: "10px" }}
-            >
-              Love It
-            </button>
-          </li>
-        ))}
-      </ul>
+      {loggedInUser && <Navbar />}
 
-      <h3>{message}</h3>
+      <Routes>
+
+        <Route path="/" element={<Login />} />
+
+        <Route path="/signup" element={<Signup />} />
+
+        <Route path="/add" element={<AddMedicine />} />
+
+        <Route path="/medicines" element={<MedicineList />} />
+
+      </Routes>
+
     </div>
   );
 }
 
-export default FavoriteFoods;
+export default App;

@@ -1,38 +1,153 @@
-.App {
-  text-align: center;
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+    background:#eaf4ff;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Navbar */
+
+nav{
+    background:#0d6efd;
+    padding:18px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
 }
 
-.App-header {
-  background-color: #1d63ef;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: rgb(231, 169, 169);
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
 }
 
-.App-link {
-  color: #61dafb;
+nav a:hover{
+    color:yellow;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Form */
+
+.container{
+    width:420px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 15px gray;
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:20px;
+    border:1px solid gray;
+    border-radius:5px;
+    font-size:16px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+button:hover{
+    background:#084298;
+}
+
+.link{
+    text-align:center;
+    margin-top:15px;
+}
+
+.link a{
+    text-decoration:none;
+    color:#0d6efd;
+}
+
+/* Table */
+
+.table-container{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+th,td{
+    border:1px solid gray;
+    padding:12px;
+    text-align:center;
+}
+
+.edit{
+    background:orange;
+    width:80px;
+    margin-right:10px;
+}
+
+.delete{
+    background:red;
+    width:80px;
+}
+
+/* Search */
+
+.search{
+    width:350px;
+    margin-bottom:20px;
+}
+
+/* Pagination */
+
+.pagination{
+    margin-top:20px;
+    text-align:center;
+}
+
+.pagination button{
+    width:50px;
+    margin:5px;
+}
+
+/* Error */
+
+.error{
+    color:red;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+/* Success */
+
+.success{
+    color:green;
+    text-align:center;
+    margin-bottom:15px;
 }
